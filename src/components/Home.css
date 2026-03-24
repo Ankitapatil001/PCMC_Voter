@@ -1,0 +1,655 @@
+/* ===============================
+   BACKGROUND
+================================ */
+.home-container {
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Reduce background image visibility */
+.home-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.75);
+  z-index: 1;
+}
+
+/* =========================
+   HOME PAGE CONTAINER
+========================= */
+.home-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8eefc, #c7d2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+}
+
+/* =========================
+   HOME CONTENT BOX
+========================= */
+.home-content {
+  background: #ffffff;
+  padding: 40px 50px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 420px;
+  max-width: 90%;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+/* =========================
+   HEADING
+========================= */
+.home-content h1 {
+  font-size: 26px;
+  color: #1e3a8a;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.home-content button {
+  width: 100%;
+  padding: 14px;
+  margin: 12px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.home-content button:hover {
+  background: linear-gradient(135deg, #1e40af, #1e3a8a);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(30, 64, 175, 0.4);
+}
+
+/* =========================
+   BACK BUTTON
+========================= */
+.back-btn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e3a8a;
+  background-color: #ffffff;
+  border: 2px solid #1e3a8a;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 480px) {
+  .home-content {
+    padding: 30px 25px;
+  }
+
+  .home-content h1 {
+    font-size: 22px;
+  }
+}
+
+
+/* ===============================
+   CENTER CONTENT CARD
+================================ */
+.overlay-box {
+  position: relative;
+  z-index: 2;
+  background: #a8b0cc;
+  padding: 35px 40px;
+  border-radius: 12px;
+  text-align: center;
+  max-width: 700px;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+.overlay-box h1 {
+  font-size: 26px;
+  font-weight: bold;
+  color: #1e2f7a;
+  margin-bottom: 10px;
+}
+
+/* Description */
+.overlay-box p {
+  font-size: 15px;
+  color: #000;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* ===============================
+   MAIN ACTION BUTTONS
+   (AI Chatbot & Voter Search)
+================================ */
+.home-action-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  padding: 12px 26px;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: #2c45a8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  min-width: 180px;
+}
+
+.action-btn:hover {
+  background-color: #1f3280;
+}
+
+/* ===============================
+   VOTER SEARCH OPTIONS
+   (Name-wise & ID-wise – VERTICAL)
+================================ */
+.card-container {
+  display: flex;
+  flex-direction: column;   /* stack buttons vertically */
+  align-items: center;      /* center buttons horizontally */
+  justify-content: flex-start; /* align buttons from top */
+  gap: 15px;                /* spacing between buttons */
+  padding: 20px;            /* optional, adds some space around container */
+}
+
+.card-container button {
+  width: 220px;             /* make all buttons same width */
+  padding: 10px 20px;       /* optional, adds button height/spacing */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card-container button:hover {
+  background-color: #2c45a8; /* change color on hover */
+  color: #fff;               /* optional, make text visible on hover */
+}
+
+
+/* ===============================
+   FORMS (Name-wise / ID-wise)
+================================ */
+.form-box {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-box input {
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #999;
+}
+
+/* Form Buttons */
+.btn-group {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn-group button {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #2c45a8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-group button:hover {
+  background-color: #1f3280;
+}
+
+
+/* Top row: Candidate Info & Get Direction */
+.btn-group-top {
+  margin-top: 15px;
+  display: flex;
+  gap: 12px;
+}
+
+.btn-group-top button {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #3b5bcc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-group-top button:hover {
+  background-color: #2c45a8;
+}
+
+/* Bottom row: Back & Cancel */
+.btn-group-bottom {
+  margin-top: 10px;
+  display: flex;
+  gap: 12px;
+}
+
+.btn-group-bottom button {
+  flex: 1;
+  padding: 10px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-group-bottom button:hover {
+  background-color: #5a6268;
+}
+
+.result-box {
+  margin-top: 20px;
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.result-item {
+  margin-bottom: 4px; /* smaller spacing between fields */
+  line-height: 1.2;
+}
+
+.chat-container {
+  width: 100%;
+  max-width: 400px;
+  height: 480px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+   margin: 30px auto;
+}
+
+.chat-history {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.chat-msg {
+  padding: 10px 14px;
+  border-radius: 18px;
+  margin: 6px 0;
+  max-width: 75%;
+  font-size: 14px;
+}
+
+.chat-msg.bot {
+  background: #ffffff;
+  align-self: flex-start;
+}
+
+.chat-msg.user {
+  background: #759ec7;
+  align-self: flex-end;
+}
+
+.chat-input-box {
+  display: flex;
+  gap: 6px;
+}
+
+.chat-input-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.chat-input-box button {
+  padding: 10px 16px;
+  border-radius: 20px;
+  background: #128c7e;
+  color: white;
+  border: none;
+}
+
+/* Chatbot Cancel Button */
+.chat-cancel-btn {
+  margin: 15px auto 0;
+  display: block;
+  padding: 10px 28px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(135deg, #ff4d4d, #d60000);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(255, 0, 0, 0.35);
+  transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+.chat-cancel-btn:hover {
+  background: linear-gradient(135deg, #ff0000, #b30000);
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(255, 0, 0, 0.45);
+}
+
+/* Active (Click) Effect */
+.chat-cancel-btn:active {
+  transform: scale(0.97);
+  box-shadow: 0 3px 8px rgba(255, 0, 0, 0.3);
+}
+
+.home-action-buttons,
+.card-container {
+  display: flex;
+  flex-direction: column;   /* VERTICAL */
+  gap: 16px;
+  align-items: center;
+}
+
+/* ===== FORCE HOME MAIN BUTTONS VERTICAL ===== */
+.home-action-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center buttons horizontally */
+  gap: 12px; /* vertical spacing between buttons */
+  width: 100%;
+}
+
+.home-action-buttons button {
+  width: 260px;
+  display: block;
+}
+
+/* CONTAINER FOR VOTER SEARCH BUTTONS */
+.home-action-buttons,
+.form-box {
+  display: flex;
+  flex-direction: column; /* stack vertically */
+  align-items: center; /* center horizontally */
+  gap: 15px; /* spacing between buttons */
+  width: 100%;
+  margin-top: 20px;
+}
+
+/* ===============================
+   FORCE ALL HOME & VOTER BUTTONS VERTICAL
+================================ */
+.home-action-buttons,
+.card-container,
+.form-box,
+.btn-group-top,
+.btn-group-bottom {
+  display: flex;
+  flex-direction: column; /* vertical stack */
+  align-items: center;    /* center horizontally */
+  gap: 15px;              /* vertical spacing */
+  width: 100%;
+}
+
+/* Make all buttons block and same width */
+.home-action-buttons button,
+.card-container button,
+.form-box button,
+.btn-group-top button,
+.btn-group-bottom button,
+.back-home-btn {
+  display: block !important;  /* force vertical layout */
+  width: 220px !important;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* BUTTON COLORS */
+.home-action-buttons button {
+  background-color: #3b5998;
+  color: white;
+}
+
+.form-box .action-btn,
+.card-container button,
+.btn-group-top button {
+  background-color: #4b70e2;
+  color: white;
+}
+
+.back-home-btn,
+.btn-group-bottom button {
+  background-color: #ccc;
+  color: #333;
+}
+
+/* Hover Effect */
+.home-action-buttons button:hover,
+.card-container button:hover,
+.form-box button:hover,
+.btn-group-top button:hover,
+.btn-group-bottom button:hover,
+.back-home-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}
+
+/* Remove any flex-wrap issues from previous CSS */
+.home-action-buttons,
+.card-container {
+  flex-wrap: nowrap !important;
+}
+
+/* ===============================
+   VERIFIED CARD – PREMIUM LOOK
+================================ */
+.verified-box {
+  max-width: 480px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 25px 30px;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(30, 64, 175, 0.25);
+  animation: fadeIn 0.6s ease forwards;
+}
+
+.verified-box h3 {
+  text-align: center;
+  color: #1e40af;
+  margin-bottom: 18px;
+  font-size: 22px;
+}
+
+.result-item {
+  padding: 6px 0;
+  font-size: 15px;
+  color: #1f2937;
+  border-bottom: 1px dashed #c7d2fe;
+}
+
+.result-item b {
+  color: #1e3a8a;
+}
+
+/* Verified buttons */
+.verified-box .btn-group-top {
+  margin-top: 20px;
+}
+
+.verified-box button {
+  width: 100%;
+  max-width: 260px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Hover */
+.verified-box button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 18px rgba(30, 64, 175, 0.4);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===============================
+   HOME MAIN FEATURE BOXES
+================================ */
+.home-box-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* INDIVIDUAL BOX */
+.home-box {
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+  border-radius: 18px;
+  padding: 30px 20px;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: 0 10px 25px rgba(30, 64, 175, 0.25);
+  transition: all 0.35s ease;
+}
+
+.home-box:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 16px 35px rgba(30, 64, 175, 0.45);
+}
+
+/* ICON */
+.box-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+/* TITLE */
+.home-box h3 {
+  font-size: 18px;
+  color: #1e40af;
+  margin-bottom: 6px;
+}
+
+/* SUBTEXT */
+.home-box p {
+  font-size: 13px;
+  color: #334155;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 700px) {
+  .home-box-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Generic input styling */
+.form-input {
+  width: 250px;          /* same width as other fields */
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+  height: 40px;          /* same height as other fields */
+}
+
+/* Gender dropdown styling to match input */
+.gender-dropdown {
+  appearance: none;       /* removes default browser arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #fff; /* same as input */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding-left: 10px;
+  font-size: 16px;
+  height: 40px;           /* same height as other fields */
+}
+
+.gender-dropdown {
+  background: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolygon points='70,100 0,0 140,0' fill='%23333'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 10px;
+}

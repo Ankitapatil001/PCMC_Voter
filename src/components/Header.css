@@ -1,0 +1,53 @@
+/* HEADER LAYOUT */
+.header {
+  display: grid;
+  grid-template-columns: 80px 1fr auto; /* 🔥 KEY */
+  align-items: center;
+  height: 70px;
+  padding: 0 20px;
+  background-color: #3b5bcc;
+  color: white;
+}
+
+/* LEFT */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+/* LOGO SIZE FIX */
+.logo {
+  width: 42px;        /* ✅ controlled size */
+  height: 42px;
+  object-fit: contain;
+}
+
+/* CENTER TITLE */
+.header-center {
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* RIGHT */
+.header-right {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* BUTTON */
+.marathi-header-btn {
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  background-color: #ffffff;
+  color: #3b5bcc;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.marathi-header-btn:hover {
+  background-color: #e6e9ff;
+}
